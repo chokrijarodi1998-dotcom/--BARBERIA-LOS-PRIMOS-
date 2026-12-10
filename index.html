@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Barbería Los Primos en Palma de Mallorca. Cortes clásicos, degradados, barba y cejas.">
+<meta name="robots" content="index,follow">
+<title>Barbería Los Primos | Palma de Mallorca</title>
+<style>
+:root{--gold:#d8b66a;--bg:#090909;--panel:#151515;--muted:#b9b9b9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f3e9;font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;background:#090909ed;border-bottom:1px solid #302719;z-index:5;backdrop-filter:blur(10px)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:20px}.brand small{display:block;color:#eee;font-size:10px;letter-spacing:4px}
+.links{display:flex;align-items:center;gap:22px;font-size:14px}.links a:hover{color:var(--gold)}
+.lang button{background:transparent;color:#fff;border:1px solid #6f5a32;padding:8px 11px;cursor:pointer}.lang button.active{background:var(--gold);color:#111}
+.hero{min-height:570px;display:grid;align-items:center;background:linear-gradient(90deg,#050505 0%,#080808ed 48%,#08080875 100%),radial-gradient(ellipse at 80% 45%,#6b5226 0%,#17120b 28%,#080808 68%)}
+.hero-inner{padding:90px 0}.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.02;max-width:720px;margin:18px 0}
+.gold{color:var(--gold)}.lead{color:#ddd;max-width:560px;font-size:18px}
+.btn{display:inline-block;margin:12px 10px 0 0;padding:13px 20px;background:var(--gold);color:#111;font-weight:bold;border:1px solid var(--gold)}
+.btn.outline{background:transparent;color:var(--gold)}
+section{padding:76px 0}.section-title{text-align:center;margin:0 0 10px;font-size:34px}.sub{text-align:center;color:var(--muted);margin:0 auto 34px;max-width:600px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid #302719;padding:22px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.card strong{font-size:16px}.price{color:var(--gold);font-size:22px;font-weight:800;white-space:nowrap}
+.about{background:#111}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.visual{min-height:300px;border:1px solid #5b4828;background:linear-gradient(135deg,#24201a,#080808 55%,#5a4624);display:grid;place-items:center;text-align:center;padding:30px}
+.visual b{font-size:38px;letter-spacing:5px;color:var(--gold)}.visual span{display:block;letter-spacing:5px;font-size:11px}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.contact{padding:24px;background:var(--panel);border:1px solid #302719}.contact h3{color:var(--gold);margin-top:0}
+footer{border-top:1px solid #302719;padding:28px 0;color:#aaa;text-align:center;font-size:13px}
+@media(max-width:700px){.links{gap:10px;font-size:12px}.links a:nth-child(2){display:none}.about-grid{grid-template-columns:1fr}.hero{min-height:500px}.hero-inner{padding:70px 0}nav{height:68px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">LOS PRIMOS<small>BARBERÍA · PALMA</small></a>
+<div class="links"><a href="#services" data-es="Servicios" data-en="Services">Servicios</a><a href="#about" data-es="Nosotros" data-en="About">Nosotros</a><a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a></div>
+<div class="lang"><button id="es" class="active" onclick="setLang('es')">ES</button><button id="en" onclick="setLang('en')">EN</button></div>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner">
+<div class="eyebrow" data-es="BARBERÍA MASCULINA · PALMA DE MALLORCA" data-en="MEN'S BARBERSHOP · PALMA DE MALLORCA">BARBERÍA MASCULINA · PALMA DE MALLORCA</div>
+<h1><span data-es="TU ESTILO," data-en="YOUR STYLE,">TU ESTILO,</span><br><span class="gold" data-es="NUESTRA PASIÓN." data-en="OUR PASSION.">NUESTRA PASIÓN.</span></h1>
+<p class="lead" data-es="Cortes con personalidad, degradados, barba y cuidado masculino. Atención cercana y profesional en Palma." data-en="Characterful haircuts, fades, beard grooming and men's care. Friendly, professional service in Palma.">Cortes con personalidad, degradados, barba y cuidado masculino. Atención cercana y profesional en Palma.</p>
+<a class="btn" href="https://wa.me/34667396371" data-es="Contactar por WhatsApp" data-en="Contact us on WhatsApp">Contactar por WhatsApp</a>
+<a class="btn outline" href="https://www.google.com/maps/dir/?api=1&destination=Carrer%20Reis%20Cat%C3%B2lics%2C%207%2C%2007007%20Palma%2C%20Illes%20Balears%2C%20Spain" data-es="Cómo llegar" data-en="Get directions">Cómo llegar</a>
+</div></section>
+<section id="services"><div class="wrap">
+<h2 class="section-title" data-es="SERVICIOS Y TARIFAS" data-en="SERVICES & PRICES">SERVICIOS Y TARIFAS</h2>
+<p class="sub" data-es="Calidad, detalle y estilo a precios claros." data-en="Quality, attention to detail and style at clear prices.">Calidad, detalle y estilo a precios claros.</p>
+<div class="cards">
+<div class="card"><strong data-es="Corte clásico (jubilados)" data-en="Classic haircut (seniors)">Corte clásico (jubilados)</strong><span class="price">10 €</span></div>
+<div class="card"><strong data-es="Corte con degradado" data-en="Fade haircut">Corte con degradado</strong><span class="price">12 €</span></div>
+<div class="card"><strong data-es="Corte infantil (menores de 5 años)" data-en="Children's haircut (under 5)">Corte infantil (menores de 5 años)</strong><span class="price">10 €</span></div>
+<div class="card"><strong data-es="Arreglo de barba" data-en="Beard trim">Arreglo de barba</strong><span class="price">8 €</span></div>
+<div class="card"><strong data-es="Corte + barba" data-en="Haircut + beard">Corte + barba</strong><span class="price">17 €</span></div>
+<div class="card"><strong data-es="Corte + barba + cejas" data-en="Haircut + beard + eyebrows">Corte + barba + cejas</strong><span class="price">18 €</span></div>
+<div class="card"><strong data-es="Cejas" data-en="Eyebrows">Cejas</strong><span class="price">3 €</span></div>
+</div></div></section>
+<section id="about" class="about"><div class="wrap about-grid">
+<div><div class="eyebrow" data-es="BARBERÍA LOS PRIMOS" data-en="BARBERÍA LOS PRIMOS">BARBERÍA LOS PRIMOS</div>
+<h2 data-es="Un buen corte cambia tu estilo." data-en="A great haircut changes your style.">Un buen corte cambia tu estilo.</h2>
+<p data-es="Ven a conocernos en Palma. Síguenos en redes para ver nuestros trabajos y novedades." data-en="Come and visit us in Palma. Follow us on social media to see our work and latest updates.">Ven a conocernos en Palma. Síguenos en redes para ver nuestros trabajos y novedades.</p>
+<a class="btn outline" href="https://www.instagram.com/barberia.los.primos1/">Instagram</a>
+<a class="btn outline" href="https://www.tiktok.com/@barberia.los.primos.1">TikTok</a></div>
+<div class="visual"><div><b>LOS PRIMOS</b><span>BARBERÍA · PALMA DE MALLORCA</span></div></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<h2 class="section-title" data-es="ENCUÉNTRANOS" data-en="FIND US">ENCUÉNTRANOS</h2><p class="sub" data-es="Te esperamos en Palma de Mallorca." data-en="We look forward to seeing you in Palma de Mallorca.">Te esperamos en Palma de Mallorca.</p>
+<div class="contact-grid">
+<div class="contact"><h3 data-es="Dirección" data-en="Address">Dirección</h3><p>C/ Reis Catòlics, 7, Llevant<br>07007 Palma, Illes Balears, España</p><a class="gold" href="https://www.google.com/maps/dir/?api=1&destination=Carrer%20Reis%20Cat%C3%B2lics%2C%207%2C%2007007%20Palma%2C%20Illes%20Balears%2C%20Spain" data-es="Abrir Google Maps →" data-en="Open Google Maps →">Abrir Google Maps →</a></div>
+<div class="contact"><h3 data-es="Teléfono" data-en="Phone">Teléfono</h3><p>+34 667 39 63 71</p><a class="gold" href="tel:+34667396371">Llamar / Call →</a></div>
+<div class="contact"><h3 data-es="Redes sociales" data-en="Social media">Redes sociales</h3><p><a href="https://www.instagram.com/barberia.los.primos1/">Instagram</a><br><a href="https://www.tiktok.com/@barberia.los.primos.1">TikTok</a></p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Barbería Los Primos · Palma de Mallorca</div></footer>
+<script>
+function setLang(lang){document.documentElement.lang=lang;document.querySelectorAll('[data-es]').forEach(el=>{el.textContent=el.getAttribute('data-'+lang)});document.getElementById('es').classList.toggle('active',lang==='es');document.getElementById('en').classList.toggle('active',lang==='en')}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
